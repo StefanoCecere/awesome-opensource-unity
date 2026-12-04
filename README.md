@@ -199,6 +199,7 @@ An intuitive Unity3d finite state machine (FSM). Designed with an emphasis on us
 
 ### Camera
 
+- [Almighty Orbit Unity](https://github.com/founden-bot/almighty-orbit-unity) - MIT Unity 6 / 2022.3 LTS orbit camera & animated GLB/FBX character showcase package on OpenUPM (`you.almighty.orbit`).
 - [UnityPixelCamera](https://github.com/ChemiKhazi/UnityPixelCamera) ⭐124 🕒8y ago- A resolution independent pixel perfect camera for Unity.
 - [DeadSimple-Pixel-Perfect-Camera](https://github.com/cmilr/DeadSimple-Pixel-Perfect-Camera) ⭐237 🕒4y ago- An exceedingly easy-to-use pixel perfect orthographic camera script for 2D scenes in Unity. Punch in a few specs and you've got a working pixel perfect camera. It's that easy.
 - [unity-camera-multi-target](https://github.com/lopespm/unity-camera-multi-target) ⭐228 🕒5mo ago- Concise Unity library which dynamically keeps a set of objects (e.g. players and important objects) in view.
